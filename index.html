@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="林予澄的單頁個人電子名片">
+  <title>林予澄 Alex Lin | Digital Card</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="回到首頁">
+      <span class="brand-mark">AL</span>
+      <span data-i18n="brand">林予澄</span>
+    </a>
+
+    <nav class="nav-links" aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#works" data-i18n="navWorks">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="pill-button" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="切換深淺色主題">
+        <span class="sun" aria-hidden="true"></span>
+        <span class="moon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-panel" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">創意工程師 / 數位策展人 / 咖啡成癮者</p>
+        <h1 class="hero-title reveal" data-i18n="heroTitle">林予澄</h1>
+        <p class="hero-subtitle reveal" data-i18n="heroSubtitle">把複雜資料變成安靜、漂亮、會說話的互動體驗。</p>
+        <div class="hero-actions reveal">
+          <a class="primary-link" href="#contact" data-i18n="heroCta">開始合作</a>
+          <a class="ghost-link" href="#works" data-i18n="heroSecond">看看亮點</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="虛擬人物視覺卡">
+        <div class="device-card tilt-card">
+          <div class="screen">
+            <div class="orbital orbital-one"></div>
+            <div class="orbital orbital-two"></div>
+            <svg class="portrait" viewBox="0 0 360 360" role="img" aria-labelledby="portraitTitle">
+              <title id="portraitTitle">林予澄的抽象人物肖像</title>
+              <defs>
+                <linearGradient id="skin" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#ffe1c8"/>
+                  <stop offset="1" stop-color="#d78b6e"/>
+                </linearGradient>
+                <linearGradient id="jacket" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#1d1d1f"/>
+                  <stop offset="1" stop-color="#5c6bff"/>
+                </linearGradient>
+              </defs>
+              <rect width="360" height="360" rx="56" fill="url(#avatarBg)"/>
+              <circle cx="180" cy="142" r="72" fill="url(#skin)"/>
+              <path d="M102 142c5-70 58-91 91-84 45 9 69 40 66 94-34-29-81-17-111-42-9 20-24 31-46 32z" fill="#14151a"/>
+              <path d="M92 318c15-78 56-113 89-113s78 35 93 113H92z" fill="url(#jacket)"/>
+              <path d="M146 213l35 49 35-49" fill="none" stroke="#f7f7fb" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="153" cy="146" r="6" fill="#1d1d1f"/>
+              <circle cx="207" cy="146" r="6" fill="#1d1d1f"/>
+              <path d="M158 176c13 12 31 13 45 0" fill="none" stroke="#6d3e35" stroke-width="7" stroke-linecap="round"/>
+              <path d="M79 91c57-67 173-60 214 27" fill="none" stroke="#75f8d2" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+              <circle cx="275" cy="87" r="10" fill="#ff375f"/>
+              <circle cx="86" cy="259" r="8" fill="#ffd60a"/>
+            </svg>
+            <div class="live-chip">
+              <span class="pulse"></span>
+              <span data-i18n="available">可接案中</span>
+            </div>
+          </div>
+          <div class="device-base"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="專長跑馬燈">
+      <div class="marquee-track">
+        <span>UX Strategy</span><span>Creative Coding</span><span>Data Storytelling</span><span>Web Animation</span>
+        <span>UX Strategy</span><span>Creative Coding</span><span>Data Storytelling</span><span>Web Animation</span>
+      </div>
+    </section>
+
+    <section class="about section-panel" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">關於我</p>
+        <h2 data-i18n="aboutTitle">一個把工程、敘事與美感混在一起的人。</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-card reveal">
+          <h3 data-i18n="bioTitle">背景</h3>
+          <p data-i18n="bioText">林予澄是台北出身的虛擬互動設計師，擅長把抽象商業目標拆成清楚的介面、動畫與資料故事。平常研究生成式 AI、聲音視覺化與城市散步路線。</p>
+        </article>
+        <article class="glass-card reveal">
+          <h3 data-i18n="interestTitle">興趣</h3>
+          <p data-i18n="interestText">底片攝影、合成器、手沖咖啡、深夜重構 CSS、收集世界各地的地鐵票卡。</p>
+        </article>
+        <article class="glass-card reveal">
+          <h3 data-i18n="mottoTitle">一句話</h3>
+          <p data-i18n="mottoText">「科技不只要快，也要讓人願意靠近。」</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="stats-section section-panel">
+      <div class="stats-copy reveal">
+        <p class="eyebrow" data-i18n="statsEyebrow">資料快照</p>
+        <h2 data-i18n="statsTitle">用數字看見節奏。</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card reveal">
+          <strong class="counter" data-target="128">0</strong>
+          <span data-i18n="statOne">完成原型</span>
+        </div>
+        <div class="stat-card reveal">
+          <strong class="counter" data-target="36">0</strong>
+          <span data-i18n="statTwo">跨域工作坊</span>
+        </div>
+        <div class="stat-card reveal">
+          <strong class="counter" data-target="9">0</strong>
+          <span data-i18n="statThree">設計獎入圍</span>
+        </div>
+        <div class="stat-card reveal">
+          <strong class="counter" data-target="4">0</strong>
+          <span data-i18n="statFour">城市駐村計畫</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="works section-panel" id="works">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="worksEyebrow">事蹟</p>
+        <h2 data-i18n="worksTitle">近期虛構亮點。</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span>2026</span>
+          <h3 data-i18n="workOneTitle">Nebula Desk 發表</h3>
+          <p data-i18n="workOneText">設計一套把會議紀錄轉為視覺任務星圖的 AI 工作台，首月吸引 12,000 名創作者試用。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span>2025</span>
+          <h3 data-i18n="workTwoTitle">城市聲景資料展</h3>
+          <p data-i18n="workTwoText">以 48 小時的台北街區聲音資料生成沉浸式網頁展覽，獲選 Future Interface Showcase。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span>2024</span>
+          <h3 data-i18n="workThreeTitle">Open Studio Mentor</h3>
+          <p data-i18n="workThreeText">帶領 80 位學生完成從研究、原型到公開展示的完整互動作品流程。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="showcase section-panel" aria-label="作品展示">
+      <div class="showcase-card reveal">
+        <div>
+          <p class="eyebrow" data-i18n="showcaseEyebrow">精選專案</p>
+          <h2 data-i18n="showcaseTitle">Aurora Atlas</h2>
+          <p data-i18n="showcaseText">一個把旅行照片、天氣、音樂與心情同步成互動地圖的私人工具。使用者拖動時間軸時，整座城市會像記憶一樣重新亮起。</p>
+        </div>
+        <div class="mini-interface" aria-hidden="true">
+          <div class="mini-top"></div>
+          <div class="mini-map">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="mini-bars"><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-panel" id="contact">
+      <div class="contact-copy reveal">
+        <p class="eyebrow" data-i18n="contactEyebrow">聯絡我</p>
+        <h2 data-i18n="contactTitle">有想法，就讓它開始發光。</h2>
+        <p data-i18n="contactText">歡迎聊網站、互動裝置、資料視覺化、品牌原型，或只是交換一份好喝咖啡清單。</p>
+      </div>
+      <div class="contact-grid reveal">
+        <a href="mailto:hello@alexlin.example">hello@alexlin.example</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://dribbble.com" target="_blank" rel="noreferrer">Dribbble</a>
+        <a href="https://line.me" target="_blank" rel="noreferrer">LINE</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span data-i18n="footer">© 2026 林予澄。虛構人物，真實靈感。</span>
+  </footer>
+</body>
+</html>
